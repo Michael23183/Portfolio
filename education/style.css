@@ -1,0 +1,97 @@
+body
+{
+     margin: 0;
+     padding: 0;
+     font-family: Arial;
+}
+
+.content
+{
+     width: 100%;
+     background: #00bcd4;
+     padding: 30px;
+     box-sizing: border-box;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+h2
+{
+     text-align: center;
+     font-size: 2.2rem;
+     margin-bottom: 30px;
+     color: black;
+}
+
+.edu-card
+{
+     width: 80%;
+     background: #1f1f1f;
+     border-radius: 20px;
+     padding: 20px;
+     margin: 0 auto 20px auto;
+     color: #e0e0e0;
+     cursor: pointer;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+     transition: background 0.3s ease-in-out;
+}
+
+.edu-card:hover
+{
+     background-color: #2a2a2a;
+}
+
+.edu-card h3
+{
+     margin-top: 0;
+     color: #1abc9c;
+     font-size: 1.5rem;
+}
+
+.edu-card p
+{
+     margin: 8px 0;
+     line-height: 1.6;
+     color: #ccc;
+}
+
+.edu-card strong
+{
+     color: #fff;
+}
+
+.edu-details
+{
+     display: none;
+     margin-top: 15px;
+     animation: fadeIn 0.5s ease-out;
+}
+
+.toggle-btn
+{
+     margin-top: 10px;
+     background-color: #007bff;
+     color: white;
+     padding: 6px 14px;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+}
+
+.toggle-btn:hover
+{
+     background-color: #0056b3;
+}
+
+
+@keyframes fadeIn
+{
+     from
+     {
+          opacity: 0;
+     }
+
+     to
+     {
+          opacity: 1;
+     }
+}
